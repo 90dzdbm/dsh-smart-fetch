@@ -183,7 +183,7 @@ export function createTools({ ctx, getConfig, manager, logger }) {
           resume: optionalBool(args.resume, 'resume'),
         },
       })
-      logger?.debug?.(`[dsh-smart-download] queued ${task.id} -> ${target} (cwd ${cwd})`)
+      logger?.debug?.(`[dsh-smart-fetch] queued ${task.id} -> ${target} (cwd ${cwd})`)
       if (!wait) {
         return text(`started ${task.id}\n${formatTaskLine(task)}\nPoll with download_status {"id":"${task.id}"}.`)
       }

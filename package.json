@@ -1,5 +1,5 @@
 {
-  "name": "dsh-smart-download",
+  "name": "dsh-smart-fetch",
   "version": "0.1.0",
   "description": "Adaptive multi-threaded downloader for DSH agents: probes the live network path, then picks 8, 32 or 64 connections per resource instead of guessing.",
   "type": "module",

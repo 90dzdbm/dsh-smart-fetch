@@ -223,7 +223,7 @@ export async function runDownload({
   onProgress,
   onChunkDone,
   onEscalate,
-  userAgent = 'dsh-smart-download/0.1',
+  userAgent = 'dsh-smart-fetch/0.1',
 }) {
   const engine = {
     plan,

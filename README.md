@@ -1,4 +1,6 @@
-# dsh-smart-download
+# dsh-smart-fetch
+
+> npm 包名是 `dsh-smart-fetch`：npm 的保留词过滤不接受包名里含 `download`，所以 GitHub 仓库沿用 `dsh-smart-download`，包名不同。
 
 为 [DeepSeek Harness](https://github.com/deepseek-ai) 的 agent 提供自适应多连接下载器：下载前先实测当前网络路径，再决定开几个连接——国内可直连的资源停在 8 个，GitHub Release 这类单连接被限速、即使走代理也跑不高的站点自动升到 32 或 64。
 
@@ -37,7 +39,7 @@
 从 npm 安装：
 
 ```
-plugin_manager install_bundle  target: dsh-smart-download
+plugin_manager install_bundle  target: dsh-smart-fetch
 ```
 
 也可以直接从仓库装：
@@ -72,8 +74,8 @@ plugin_manager install_bundle  target: link:D:\path\to\dsh-smart-download
 
 ```yaml
 - insert:
-    - id: dsh-smart-download
-      name: dsh-smart-download
+    - id: dsh-smart-fetch
+      name: dsh-smart-fetch
       config:
         threads: { severe: 96, max: 96 }
         hostClassOverrides: { "mirror.example.com": "severe" }

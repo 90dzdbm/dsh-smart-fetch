@@ -259,7 +259,7 @@ export async function probeResource({
   env = process.env,
 }) {
   const requestHeaders = {
-    'user-agent': 'dsh-smart-download/0.1',
+    'user-agent': 'dsh-smart-fetch/0.1',
     accept: '*/*',
     ...headers,
   }

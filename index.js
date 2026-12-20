@@ -1,5 +1,5 @@
 /**
- * dsh-smart-download — entry point.
+ * dsh-smart-fetch — entry point.
  *
  * A DSH host plugin that gives agents a download tool which decides for itself
  * how many connections a resource deserves: a handful for a fast direct host,
@@ -16,7 +16,7 @@ import { resolveConfig, ConfigError } from './src/config.js'
 import { DownloadManager } from './src/tasks.js'
 import { createTools } from './src/tools.js'
 
-export const name = 'dsh-smart-download'
+export const name = 'dsh-smart-fetch'
 
 export const inject = ['tools']
 
@@ -38,7 +38,7 @@ export function apply(ctx, config) {
     resolved = resolveConfig(config)
   } catch (error) {
     const detail = error instanceof ConfigError ? error.message : String(error?.message ?? error)
-    ctx.logger?.warn?.(`[dsh-smart-download] ${detail}; falling back to defaults`)
+    ctx.logger?.warn?.(`[dsh-smart-fetch] ${detail}; falling back to defaults`)
     resolved = resolveConfig(undefined)
   }
 
@@ -56,7 +56,7 @@ export function apply(ctx, config) {
   }
 
   ctx.logger?.debug?.(
-    `[dsh-smart-download] ready: threads direct=${resolved.threads.direct} proxied=${resolved.threads.proxied} severe=${resolved.threads.severe} proxy=${resolved.proxy}`,
+    `[dsh-smart-fetch] ready: threads direct=${resolved.threads.direct} proxied=${resolved.threads.proxied} severe=${resolved.threads.severe} proxy=${resolved.proxy}`,
   )
 
   // Registered last so it runs after the tool registrations above are torn
@@ -69,7 +69,7 @@ export function apply(ctx, config) {
         } catch {}
       }
     },
-    'dsh-smart-download.dispose',
+    'dsh-smart-fetch.dispose',
   )
 }
 

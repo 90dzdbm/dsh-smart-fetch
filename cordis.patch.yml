@@ -1,11 +1,11 @@
-# dsh-smart-download — DSH bundle patch
+# dsh-smart-fetch — DSH bundle patch
 #
 # Inserts the plugin row into the profile's cordis tree. Installed with:
 #   dsh plugin --profile <name> add <spec>
 # or, for local development:
-#   dsh plugin --profile <name> add link:D:\DeepSeek\dsh-smart-download
+#   dsh plugin --profile <name> add link:D:\DeepSeek\dsh-smart-fetch
 
 - insert:
-    - id: dsh-smart-download
-      name: dsh-smart-download
+    - id: dsh-smart-fetch
+      name: dsh-smart-fetch
       config: {}

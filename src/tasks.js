@@ -244,7 +244,7 @@ export class DownloadManager {
     }
     task.plan = plan
 
-    this.logger?.debug?.(`[dsh-smart-download] ${task.id} ${describePlan(plan, task.config)}`)
+    this.logger?.debug?.(`[dsh-smart-fetch] ${task.id} ${describePlan(plan, task.config)}`)
 
     const { part, state: statePath } = partPaths(task.target)
     await fsp.mkdir(path.dirname(task.target), { recursive: true })
@@ -259,7 +259,7 @@ export class DownloadManager {
     })
     const resuming = existing !== undefined && decision.resumable && plan.multithread
     if (existing !== undefined && !decision.resumable) {
-      this.logger?.debug?.(`[dsh-smart-download] ${task.id} not resuming: ${decision.reason}`)
+      this.logger?.debug?.(`[dsh-smart-fetch] ${task.id} not resuming: ${decision.reason}`)
     }
 
     const state = resuming
