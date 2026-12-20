@@ -5,8 +5,15 @@
   "type": "module",
   "main": "index.js",
   "icon": "./icon.svg",
-  "private": true,
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/90dzdbm/dsh-smart-download.git"
+  },
+  "homepage": "https://github.com/90dzdbm/dsh-smart-download#readme",
+  "bugs": {
+    "url": "https://github.com/90dzdbm/dsh-smart-download/issues"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",
@@ -41,5 +48,9 @@
   },
   "scripts": {
     "test": "node --test \"test/*.test.mjs\""
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
   }
 }

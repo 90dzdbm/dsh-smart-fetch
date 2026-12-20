@@ -34,10 +34,16 @@
 
 要求 DeepSeek Harness 0.2.x 或更高（见 `engines.dsh`）。
 
-在 Plugin Manager 中安装本仓库，或直接用工具安装、把仓库地址填进 `target`：
+从 npm 安装：
 
 ```
-plugin_manager install_bundle  target: github:owner/dsh-smart-download
+plugin_manager install_bundle  target: dsh-smart-download
+```
+
+也可以直接从仓库装：
+
+```
+plugin_manager install_bundle  target: github:90dzdbm/dsh-smart-download
 ```
 
 本地开发用目录链接，改完文件后重新启用该行即可重载，无需重启：

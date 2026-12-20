@@ -21,7 +21,11 @@ test('the manifest declares a loadable host bundle', () => {
   assert.equal(manifest.exports['./icon'], './icon.svg')
   assert.equal(manifest.exports['./locale/*.json'], './locale/*.json')
   assert.equal(manifest.dsh.bundle.patch, './cordis.patch.yml')
-  assert.ok(manifest.private, 'this bundle is not published to a registry')
+  // Published to npm, so it must not be private and must resolve against the
+  // public registry rather than whatever mirror the machine happens to use.
+  assert.equal(manifest.private, undefined)
+  assert.equal(manifest.publishConfig.registry, 'https://registry.npmjs.org')
+  assert.equal(manifest.repository.url, 'git+https://github.com/90dzdbm/dsh-smart-download.git')
 })
 
 test('engines.dsh accepts the 0.2 line and newer', () => {
@@ -91,4 +95,3 @@ test('the src tree is plain ESM with no host dependency', () => {
     assert.ok(!source.includes('require('), name + ' must be ESM')
   }
 })
-
