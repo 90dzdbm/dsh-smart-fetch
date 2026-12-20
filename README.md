@@ -34,7 +34,7 @@
 
 ## 安装
 
-要求 DeepSeek Harness 0.2.x 或更高（见 `engines.dsh`）。
+要求 DeepSeek Harness 0.2.0 或更高，任何版本线都可以（见 `engines.dsh`）。
 
 从 npm 安装：
 
@@ -120,7 +120,7 @@ npm test
 
 ## 兼容性
 
-- DSH `^0.2.0 || ^0.3.0-rc.4`
+- DSH `>=0.2.0`——含 0.2.x、0.3.x 及其预发布版本，以及后续任何版本线
 - 纯 ESM，Node 内置模块实现，无第三方依赖
 - 只注册 host 侧工具，不注入任何浏览器 UI
 

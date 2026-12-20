@@ -28,10 +28,12 @@ test('the manifest declares a loadable host bundle', () => {
   assert.equal(manifest.repository.url, 'git+https://github.com/90dzdbm/dsh-smart-fetch.git')
 })
 
-test('engines.dsh accepts the 0.2 line and newer', () => {
-  const range = manifest.engines.dsh
-  assert.ok(range.includes('^0.2.0'), 'DSH 0.2.x must accept this bundle, got ' + range)
-  assert.ok(range.includes('^0.3.0'), 'a newer DSH line must be accepted too, got ' + range)
+test('engines.dsh opens upward from 0.2.0 instead of naming lines', () => {
+  // DSH matches with includePrerelease, so one open lower bound covers every
+  // later line and its prereleases. A caret or an added upper bound rejects
+  // each version it does not name: ^0.3.0-rc.4 refused 0.3.0-rc.2, and no
+  // caret covers both 0.2.x and 0.4.x.
+  assert.equal(manifest.engines.dsh, '>=0.2.0')
 })
 
 test('the patch inserts a row named after the package', () => {
