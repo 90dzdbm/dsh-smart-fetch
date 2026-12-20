@@ -1,0 +1,8 @@
+node_modules/
+*.part
+*.part.json
+live-check/
+readme-check/
+
+# local profile state, never part of the package
+.vibe/

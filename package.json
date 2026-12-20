@@ -1,0 +1,45 @@
+{
+  "name": "dsh-smart-download",
+  "version": "0.1.0",
+  "description": "Adaptive multi-threaded downloader for DSH agents: probes the live network path, then picks 8, 32 or 64 connections per resource instead of guessing.",
+  "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "private": true,
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "download",
+    "multithread",
+    "range",
+    "proxy"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.2.0 || ^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\""
+  }
+}

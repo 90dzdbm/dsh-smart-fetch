@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Smart download",
+    "description": "Gives the agent an adaptive multi-connection downloader. Before transferring a resource it measures the live path, then chooses 8, 16, 32 or 64 connections: direct-link domestic hosts settle at 8, while hosts whose per-connection bandwidth stays throttled even through a proxy — GitHub release assets and similar — are escalated to 32 or 64. Resumes from a partial file across sessions and keeps everything inside the session workspace."
+  }
+}

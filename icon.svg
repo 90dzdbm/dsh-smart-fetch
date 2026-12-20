@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36">
+  <!-- Three parallel streams feeding one download arrow. -->
+  <rect x="10.9" y="7" width="2.4" height="9.8" rx="1.2" fill="#5B8FC7"/>
+  <rect x="16.8" y="6" width="2.4" height="10.8" rx="1.2" fill="#33689E"/>
+  <rect x="22.7" y="7" width="2.4" height="9.8" rx="1.2" fill="#5B8FC7"/>
+  <path d="M9.5 15.4h17L18 28.6z" fill="#33689E"/>
+</svg>
