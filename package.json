@@ -1,6 +1,6 @@
 {
   "name": "dsh-smart-fetch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Adaptive multi-threaded downloader for DSH agents: probes the live network path, then picks 8, 32 or 64 connections per resource instead of guessing.",
   "type": "module",
   "main": "index.js",
@@ -8,11 +8,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/90dzdbm/dsh-smart-download.git"
+    "url": "git+https://github.com/90dzdbm/dsh-smart-fetch.git"
   },
-  "homepage": "https://github.com/90dzdbm/dsh-smart-download#readme",
+  "homepage": "https://github.com/90dzdbm/dsh-smart-fetch#readme",
   "bugs": {
-    "url": "https://github.com/90dzdbm/dsh-smart-download/issues"
+    "url": "https://github.com/90dzdbm/dsh-smart-fetch/issues"
   },
   "keywords": [
     "dsh",

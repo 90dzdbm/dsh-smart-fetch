@@ -25,7 +25,7 @@ test('the manifest declares a loadable host bundle', () => {
   // public registry rather than whatever mirror the machine happens to use.
   assert.equal(manifest.private, undefined)
   assert.equal(manifest.publishConfig.registry, 'https://registry.npmjs.org')
-  assert.equal(manifest.repository.url, 'git+https://github.com/90dzdbm/dsh-smart-download.git')
+  assert.equal(manifest.repository.url, 'git+https://github.com/90dzdbm/dsh-smart-fetch.git')
 })
 
 test('engines.dsh accepts the 0.2 line and newer', () => {
